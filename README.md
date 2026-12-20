@@ -11,9 +11,6 @@
   <a href="mailto:akshanverma0310@gmail.com">
     <img src="https://img.shields.io/badge/Email-akshanverma0310%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://instagram.com/akshanverma_03">
-    <img src="https://img.shields.io/badge/Instagram-akshanverma__03-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
 </p>
 
 <p align="center">
@@ -160,9 +157,6 @@ I'm a **Full-Stack AI Engineer & Developer** who enjoys turning messy real-world
   </a>
   <a href="mailto:akshanverma0310@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://instagram.com/akshanverma_03" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
 
